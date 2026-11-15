@@ -131,7 +131,7 @@ Bad input stops the run with every problem listed (with line numbers) and exit s
 - The diagrams were rendered with the Mermaid CLI and checked by eye.
 - The bank names the Cyber Essentials scheme, the UK data protection fee and personal data breach reporting, without stating any rule beyond that they exist and need legal review. For this repository the ICO pages on breach reporting (notify where a risk is likely, as soon as possible and where feasible within 72 hours) and on the data protection fee, and the scheme operator's page on Cyber Essentials (certification valid for 12 months) were checked. The documents do not restate those rules.
 - The tool has been run only on the fictional example and on synthetic test input. It has not been used on a real deal.
-- It has been run on Python 3.13 here. The CI matrix covers 3.10 to 3.13 and was not run from this environment.
+- It has been run on Python 3.13 here. The CI matrix covers 3.10 to 3.13 and passes on GitHub Actions.
 
 ## Roadmap
 
